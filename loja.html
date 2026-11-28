@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loja Oficial – AEA Araçatuba</title>
+  <meta name="description" content="Loja oficial da Associação Esportiva Araçatuba. Camisas e produtos oficiais do Canário." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .shop-section { padding: 4rem 0 6rem; }
+    .shop-product { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; max-width: 960px; margin: 0 auto; }
+    .shop-product-img { position: relative; border-radius: var(--radius); overflow: hidden; background: #f8f8f8; }
+    .shop-product-img img { width: 100%; display: block; object-fit: contain; aspect-ratio: 1; padding: 2rem; }
+    .shop-badge { position: absolute; top: 1rem; left: 1rem; background: var(--blue); color: #fff; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.3rem 0.7rem; border-radius: 2rem; }
+    .shop-product-info { display: flex; flex-direction: column; gap: 1.25rem; }
+    .product-category { font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--blue); }
+    .product-name { font-family: 'Bebas Neue', sans-serif; font-size: 2.2rem; line-height: 1.1; color: var(--navy); margin: 0; }
+    .product-price { display: flex; flex-direction: column; gap: 0.2rem; }
+    .product-price strong { font-size: 2rem; color: var(--navy); font-family: 'Bebas Neue', sans-serif; letter-spacing: 1px; }
+    .product-price span { font-size: 0.85rem; color: var(--text-muted); }
+    .product-desc { font-size: 0.95rem; color: var(--text-muted); line-height: 1.6; margin: 0; }
+    .product-sizes-label { font-size: 0.85rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--navy); margin-bottom: 0.5rem; }
+    .size-buttons { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .size-btn { width: 48px; height: 48px; border: 2px solid #d1d5db; background: #fff; border-radius: 0.4rem; font-weight: 700; font-size: 0.85rem; cursor: pointer; transition: all 0.15s; color: var(--navy); }
+    .size-btn:hover { border-color: var(--blue); color: var(--blue); }
+    .size-btn.active { border-color: var(--blue); background: var(--blue); color: #fff; }
+    .product-shipping { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; color: #16a34a; font-weight: 600; padding: 0.75rem 1rem; background: #f0fdf4; border-radius: 0.4rem; border: 1px solid #bbf7d0; }
+    .product-buy-btn { width: 100%; justify-content: center; font-size: 1.1rem; padding: 1rem 2rem; }
+    .product-mp-note { font-size: 0.8rem; color: var(--text-muted); text-align: center; margin: 0; }
+    .product-mp-note i { color: #009ee3; margin-right: 0.3rem; }
+    .shop-coming-soon { margin-top: 5rem; text-align: center; padding: 3rem; border: 2px dashed #e5e7eb; border-radius: var(--radius); max-width: 480px; margin-left: auto; margin-right: auto; margin-top: 5rem; }
+    .shop-coming-soon p { color: var(--text-muted); font-size: 0.95rem; margin: 0.5rem 0 0; }
+    @media (max-width: 768px) {
+      .shop-product { grid-template-columns: 1fr; gap: 2rem; }
+      .product-name { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <p class="topbar-text">🏆 Associação Esportiva Araçatuba — O Canarinho Voltou!</p>
+    <div class="social-links">
+      <a href="https://www.instagram.com/aearacatubaofc/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/aearacatubaofc/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://www.youtube.com/@AEATVOficial" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.tiktok.com/@aearacatubaofc" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+      <a href="https://x.com/aearacatubaofc" target="_blank" rel="noopener" aria-label="X / Twitter"><i class="fab fa-x-twitter"></i></a>
+    </div>
+  </div>
+</div>
+
+<nav class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo">
+      <img src="assets/logo.png" alt="AEA Araçatuba" />
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Início</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="transparencia.html">Transparência</a></li>
+      <li><a href="loja.html" class="active">Loja</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav">
+    <div class="container">
+      <a href="index.html">Início</a>
+      <a href="blog.html">Blog</a>
+      <a href="transparencia.html">Transparência</a>
+      <a href="loja.html">Loja</a>
+    </div>
+  </div>
+</nav>
+
+<div class="page-banner">
+  <div class="page-banner-pattern"></div>
+  <div class="container page-banner-content">
+    <nav class="page-banner-breadcrumb" aria-label="Breadcrumb">
+      <a href="index.html">Início</a>
+      <span>/</span>
+      <span>Loja</span>
+    </nav>
+    <h1>Loja <em>Oficial</em></h1>
+    <p>Produtos oficiais da Associação Esportiva Araçatuba. Vista as cores do Canário.</p>
+  </div>
+</div>
+
+<section class="shop-section">
+  <div class="container">
+
+    <div class="shop-product fade-up">
+
+      <div class="shop-product-img">
+        <img src="assets/loja/camisa-aea-2027.webp" alt="Camisa Oficial AEA Araçatuba 2027 – Amarela com detalhes azuis, Kappa" />
+        <span class="shop-badge">Em estoque</span>
+      </div>
+
+      <div class="shop-product-info">
+        <span class="product-category">Camisas de Futebol</span>
+        <h1 class="product-name">Camisa Oficial AEA 2027<br />Temporada 2027</h1>
+
+        <div class="product-price">
+          <strong>R$ 149,90</strong>
+          <span>ou 3x de R$ 49,97 sem juros no cartão</span>
+        </div>
+
+        <p class="product-desc">Vista as cores do AEA! Camisa modelo torcedor 2027, com design exclusivo, tecido leve e confortável, ideal para acompanhar o time dentro e fora dos estádios.</p>
+
+        <div>
+          <p class="product-sizes-label">Tamanho</p>
+          <div class="size-buttons">
+            <button class="size-btn" data-size="P">P</button>
+            <button class="size-btn" data-size="M">M</button>
+            <button class="size-btn" data-size="G">G</button>
+            <button class="size-btn" data-size="GG">GG</button>
+            <button class="size-btn" data-size="XGG">XGG</button>
+          </div>
+        </div>
+
+        <div class="product-shipping">
+          <i class="fas fa-truck"></i> Frete grátis para todo o Brasil
+        </div>
+
+        <a href="#" class="btn btn-yellow product-buy-btn">
+          <i class="fas fa-shopping-bag"></i> Comprar agora
+        </a>
+
+        <p class="product-mp-note">
+          <i class="fab fa-pix"></i> Pague com PIX, cartão de crédito ou boleto via Mercado Pago
+        </p>
+      </div>
+
+    </div>
+
+    <div class="shop-coming-soon fade-up">
+      <p class="section-label blue" style="justify-content:center;display:flex;">Em breve</p>
+      <p>Novos produtos chegando em breve. Acompanhe nossas redes sociais para ficar por dentro.</p>
+    </div>
+
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-brand-logo">
+          <img src="assets/logo.png" alt="Logo AEA" />
+          <strong>A.E.A. Araçatuba</strong>
+        </div>
+        <p>Mais do que lembrar o passado, estamos construindo o futuro.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/aearacatubaofc/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.facebook.com/aearacatubaofc/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://www.youtube.com/@AEATVOficial" target="_blank" rel="noopener" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="https://www.tiktok.com/@aearacatubaofc" target="_blank" rel="noopener" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="https://x.com/aearacatubaofc" target="_blank" rel="noopener" aria-label="X"><i class="fab fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="transparencia.html">Transparência</a></li>
+          <li><a href="loja.html">Loja</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Institucional</h4>
+        <ul>
+          <li><a href="#">Sobre o Clube</a></li>
+          <li><a href="#">História</a></li>
+          <li><a href="#">Diretoria</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:aearacatuba@aearacatuba.com.br">aearacatuba@aearacatuba.com.br</a></li>
+          <li><a href="#">Araçatuba – SP</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Associação Esportiva Araçatuba. Todos os direitos reservados.</p>
+      <p class="vexo-credit">Site desenvolvido por <a href="https://byvexo.com.br/" target="_blank" rel="noopener">Vexo</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  document.querySelectorAll('.size-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
