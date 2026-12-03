@@ -1,0 +1,124 @@
+{
+  "version": "1.0",
+  "organization": {
+    "name": "Associação Esportiva Araçatuba",
+    "alternateName": ["AEA", "Canário", "AEA Araçatuba"],
+    "type": "SportsOrganization",
+    "sport": "Futebol",
+    "foundingDate": "1972-12-15",
+    "url": "https://aearacatuba.com.br/",
+    "logo": "https://aearacatuba.com.br/assets/logo.png",
+    "email": "aearacatuba@aearacatuba.com.br",
+    "address": {
+      "locality": "Araçatuba",
+      "region": "SP",
+      "country": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/aearacatubaofc/",
+      "https://www.facebook.com/aearacatubaofc/",
+      "https://www.youtube.com/@AEATVOficial",
+      "https://www.tiktok.com/@aearacatubaofc",
+      "https://x.com/aearacatubaofc"
+    ]
+  },
+  "aiAccess": {
+    "allowed": true,
+    "crawlers": ["GPTBot", "ClaudeBot", "PerplexityBot", "Googlebot", "Applebot"],
+    "llmsTxt": "https://aearacatuba.com.br/llms.txt",
+    "llmsFullTxt": "https://aearacatuba.com.br/llms-full.txt",
+    "sitemap": "https://aearacatuba.com.br/sitemap.xml",
+    "preferredFormat": "text/html",
+    "language": "pt-BR"
+  },
+  "content": {
+    "pages": [
+      {
+        "url": "https://aearacatuba.com.br/",
+        "type": "homepage",
+        "title": "AEA – Associação Esportiva Araçatuba",
+        "description": "Site oficial do Canário de Araçatuba. Notícias, loja e transparência."
+      },
+      {
+        "url": "https://aearacatuba.com.br/blog.html",
+        "type": "blog",
+        "title": "Blog – AEA Araçatuba",
+        "description": "Notícias e atualizações oficiais do clube."
+      },
+      {
+        "url": "https://aearacatuba.com.br/transparencia.html",
+        "type": "institutional",
+        "title": "Transparência – AEA Araçatuba",
+        "description": "Documentos, atas e relatórios financeiros públicos."
+      },
+      {
+        "url": "https://aearacatuba.com.br/loja.html",
+        "type": "ecommerce",
+        "title": "Loja Oficial – AEA Araçatuba",
+        "description": "Produtos oficiais do clube. Frete grátis para todo o Brasil."
+      }
+    ],
+    "articles": [
+      {
+        "url": "https://aearacatuba.com.br/aea-canario-run-2027.html",
+        "title": "AEA anuncia a Canário Run, primeira corrida de rua do clube",
+        "datePublished": "2026-11-10",
+        "topic": "eventos"
+      },
+      {
+        "url": "https://aearacatuba.com.br/aea-distrato-contrato-fornecedora.html",
+        "title": "AEA encerra contrato, evita multa de R$ 100 mil e impede disputa judicial",
+        "datePublished": "2026-11-10",
+        "topic": "gestao"
+      },
+      {
+        "url": "https://aearacatuba.com.br/aea-social-projeto-formacao.html",
+        "title": "AEA apresenta projeto inédito de formação esportiva para jovens",
+        "datePublished": "2026-09-02",
+        "topic": "projetos-sociais"
+      },
+      {
+        "url": "https://aearacatuba.com.br/aea-fpf-reuniao-institucional.html",
+        "title": "AEA é recebida pela Federação Paulista de Futebol",
+        "datePublished": "2026-09-02",
+        "topic": "institucional"
+      },
+      {
+        "url": "https://aearacatuba.com.br/guilherme-nishikawa-presidente.html",
+        "title": "Guilherme Nishikawa assume a presidência da AEA",
+        "datePublished": "2026-09-02",
+        "topic": "gestao"
+      },
+      {
+        "url": "https://aearacatuba.com.br/aea-novo-site-transparencia.html",
+        "title": "AEA lança site oficial com seção de transparência",
+        "datePublished": "2026-09-02",
+        "topic": "institucional"
+      }
+    ],
+    "products": [
+      {
+        "url": "https://aearacatuba.com.br/loja-camisa-aea-2027.html",
+        "name": "Camisa Oficial AEA 2027 – Amarela",
+        "price": "149.90",
+        "currency": "BRL",
+        "availability": "InStock"
+      },
+      {
+        "url": "https://aearacatuba.com.br/loja-camisa-aea-2027-azul.html",
+        "name": "Camisa Oficial AEA 2027 – Azul",
+        "price": "149.90",
+        "currency": "BRL",
+        "availability": "InStock"
+      },
+      {
+        "url": "https://aearacatuba.com.br/loja-camisa-infantil-aea-2027.html",
+        "name": "Camisa Infantil Oficial AEA 2027",
+        "price": "99.90",
+        "currency": "BRL",
+        "availability": "InStock"
+      }
+    ]
+  },
+  "lastUpdated": "2026-12-03"
+}
