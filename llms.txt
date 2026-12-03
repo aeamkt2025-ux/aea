@@ -1,36 +1,38 @@
 # Associação Esportiva Araçatuba (AEA)
 
-> Clube de futebol brasileiro fundado em 15 de dezembro de 1972, com sede em Araçatuba, interior de São Paulo. Conhecido como Canário, o clube disputa competições da Federação Paulista de Futebol (FPF). Em 2026, passou por uma reestruturação institucional com nova gestão eleita.
+> Clube de futebol brasileiro fundado em 15 de dezembro de 1972, com sede em Araçatuba, interior de São Paulo. Conhecido como Canário, disputa competições da Federação Paulista de Futebol (FPF). Em 2026, passou por reestruturação institucional com nova gestão eleita.
 
-## Informações principais
+## Site oficial
 
-- **Nome oficial:** Associação Esportiva Araçatuba
-- **Apelido:** Canário
-- **Fundação:** 15 de dezembro de 1972
-- **Sede:** Araçatuba, São Paulo, Brasil
-- **Presidente:** Guilherme Nishikawa (desde 2026)
-- **Modalidade:** Futebol
-- **Federação:** Federação Paulista de Futebol (FPF)
-- **Site oficial:** https://aearacatuba.com.br/
-- **E-mail:** aearacatuba@aearacatuba.com.br
+- [Início](https://aearacatuba.com.br/): Página principal com notícias, projetos e loja oficial.
+- [Blog / Notícias](https://aearacatuba.com.br/blog.html): Publicações oficiais do clube.
+- [Transparência](https://aearacatuba.com.br/transparencia.html): Documentos, atas e relatórios financeiros públicos.
+- [Loja Oficial](https://aearacatuba.com.br/loja.html): Produtos oficiais com frete grátis para todo o Brasil.
 
-## Páginas principais
+## Referência completa
 
-- Início: https://aearacatuba.com.br/
-- Blog / Notícias: https://aearacatuba.com.br/blog.html
-- Transparência: https://aearacatuba.com.br/transparencia.html
-- Loja oficial: https://aearacatuba.com.br/loja.html
+- [llms-full.txt](https://aearacatuba.com.br/llms-full.txt): Documento completo com histórico, projetos, produtos, diretoria e conteúdo do site para uso por modelos de linguagem.
+
+## Informações do clube
+
+- Nome oficial: Associação Esportiva Araçatuba
+- Apelido: Canário
+- Fundação: 15 de dezembro de 1972
+- Sede: Araçatuba, São Paulo, Brasil
+- Presidente: Guilherme Nishikawa (desde 2026)
+- Modalidade: Futebol
+- Federação: Federação Paulista de Futebol (FPF)
+- Contato: aearacatuba@aearacatuba.com.br
 
 ## Projetos em andamento (2026–2027)
 
-- **AEA Social — Ano I:** Núcleo de Formação de Futebol para 60 jovens entre 14 e 19 anos de Araçatuba.
-- **Canário Run:** Primeira corrida de rua organizada pelo clube, marcada para 4 de abril de 2027, em parceria com a Data Click Run.
-- **Reestruturação institucional:** Nova gestão com foco em transparência, organização financeira e planejamento 2027–2029.
+- [AEA Social — Ano I](https://aearacatuba.com.br/aea-social-projeto-formacao.html): Núcleo de Formação de Futebol para 60 jovens entre 14 e 19 anos de Araçatuba.
+- [Canário Run](https://aearacatuba.com.br/aea-canario-run-2027.html): Primeira corrida de rua organizada pelo clube, marcada para 4 de abril de 2027.
 
 ## Redes sociais
 
-- Instagram: https://www.instagram.com/aearacatubaofc/
-- Facebook: https://www.facebook.com/aearacatubaofc/
-- YouTube: https://www.youtube.com/@AEATVOficial
-- TikTok: https://www.tiktok.com/@aearacatubaofc
-- X (Twitter): https://x.com/aearacatubaofc
+- [Instagram](https://www.instagram.com/aearacatubaofc/)
+- [Facebook](https://www.facebook.com/aearacatubaofc/)
+- [YouTube](https://www.youtube.com/@AEATVOficial)
+- [TikTok](https://www.tiktok.com/@aearacatubaofc)
+- [X (Twitter)](https://x.com/aearacatubaofc)
